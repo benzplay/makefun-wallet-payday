@@ -6,7 +6,7 @@
 - Prize: $2, 3 paid places. Entry fee: $0, verified free (`entryFeeUsd: null`, 12 Dec 2026).
 - Deadline: 13 Dec 2026 08:40 WIB (2026-12-13T01:40:00Z).
 
-## The line (149 characters)
+## The line (148 characters)
 
 > Yesterday I paid $1,240 rent, $86 groceries and $39 for my cousin's wedding envelope; today I hold $3.17, two receipts, and a grudge against payday.
 
